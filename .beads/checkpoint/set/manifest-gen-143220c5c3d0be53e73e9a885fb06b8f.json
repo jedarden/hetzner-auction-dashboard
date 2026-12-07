@@ -1,0 +1,221 @@
+{
+  "attempt_outcome_count": 6,
+  "bounds": {
+    "record_inline": 65536,
+    "seg_seal": 65536,
+    "shard_merge": 24576,
+    "shard_split": 98304,
+    "shard_target": 32768
+  },
+  "created_at": "2026-12-07T05:03:40.360513086Z",
+  "event_count": 248,
+  "format": "checkpoint-set-v2",
+  "issue_count": 90,
+  "max_local_ingestion_sequence": 248,
+  "profile": "native-v1",
+  "receipt_count": 0,
+  "redaction_record_count": 0,
+  "schema_version": 1,
+  "segments": [
+    {
+      "byte_length": 65492,
+      "event_count": 181,
+      "has_oversize_records": false,
+      "origin_range": {
+        "first": [
+          "43f3f76f-2ce3-d613-9e25-d73a9451c143",
+          1
+        ],
+        "last": [
+          "43f3f76f-2ce3-d613-9e25-d73a9451c143",
+          181
+        ]
+      },
+      "path": "set/seg/e6f4db89106dbdee82aa1850de435a7de7e0c1ce1e6e5eae3cf50de93345dc91.jsonl",
+      "sequence_range": [
+        1,
+        181
+      ],
+      "sha256": "e6f4db89106dbdee82aa1850de435a7de7e0c1ce1e6e5eae3cf50de93345dc91"
+    }
+  ],
+  "shards": [
+    {
+      "byte_length": 3647,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/9a44463c9bf96c148acab0b393fe56c03f7b48d993c33e97db40da4fcea447f4.jsonl",
+      "prefix": "hetznera-0",
+      "record_count": 3,
+      "sha256": "9a44463c9bf96c148acab0b393fe56c03f7b48d993c33e97db40da4fcea447f4"
+    },
+    {
+      "byte_length": 22505,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/0d9413b201c06972366c5ea09c6918399dde51c4c14650f57651a4aad76affbc.jsonl",
+      "prefix": "hetznera-1",
+      "record_count": 12,
+      "sha256": "0d9413b201c06972366c5ea09c6918399dde51c4c14650f57651a4aad76affbc"
+    },
+    {
+      "byte_length": 6836,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/0b89ef834bb8411b7d25605a613da29991b4537ca1c30acd9fdfd9a77a433f06.jsonl",
+      "prefix": "hetznera-2",
+      "record_count": 6,
+      "sha256": "0b89ef834bb8411b7d25605a613da29991b4537ca1c30acd9fdfd9a77a433f06"
+    },
+    {
+      "byte_length": 10271,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/92f2ec8c7f4dc125f02095fb1f5075136f4d0ed470df16102373b39d93dbfb47.jsonl",
+      "prefix": "hetznera-3",
+      "record_count": 7,
+      "sha256": "92f2ec8c7f4dc125f02095fb1f5075136f4d0ed470df16102373b39d93dbfb47"
+    },
+    {
+      "byte_length": 8753,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/a2fdfc6f457facddfe29a1ba73a6e838e3494d73f4d0e258b7155ebc55f0a5b9.jsonl",
+      "prefix": "hetznera-4",
+      "record_count": 5,
+      "sha256": "a2fdfc6f457facddfe29a1ba73a6e838e3494d73f4d0e258b7155ebc55f0a5b9"
+    },
+    {
+      "byte_length": 7502,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/e899367ce4aba8899f450ba785d66827652f8fb7932180d19d83a7c054508201.jsonl",
+      "prefix": "hetznera-5",
+      "record_count": 4,
+      "sha256": "e899367ce4aba8899f450ba785d66827652f8fb7932180d19d83a7c054508201"
+    },
+    {
+      "byte_length": 15477,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/37f0c7d4ae946897922a0a412ed47817eaaed7d2dba10c9d30470778441f6690.jsonl",
+      "prefix": "hetznera-6",
+      "record_count": 3,
+      "sha256": "37f0c7d4ae946897922a0a412ed47817eaaed7d2dba10c9d30470778441f6690"
+    },
+    {
+      "byte_length": 19307,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/a2b619d142c7c96f9cda8ed8f718756fb8b38506e01e2394c4ab8d283322ff04.jsonl",
+      "prefix": "hetznera-7",
+      "record_count": 10,
+      "sha256": "a2b619d142c7c96f9cda8ed8f718756fb8b38506e01e2394c4ab8d283322ff04"
+    },
+    {
+      "byte_length": 8470,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/84c57094148876bba5180f4c0c58b049e6b44c2c9317e6f6ccfa2e63bcb40664.jsonl",
+      "prefix": "hetznera-8",
+      "record_count": 5,
+      "sha256": "84c57094148876bba5180f4c0c58b049e6b44c2c9317e6f6ccfa2e63bcb40664"
+    },
+    {
+      "byte_length": 4849,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/0320d477fe058beccb925b4f1bfdaa7ac6e1f0516fba01cf6c0c4dd113afeb56.jsonl",
+      "prefix": "hetznera-9",
+      "record_count": 3,
+      "sha256": "0320d477fe058beccb925b4f1bfdaa7ac6e1f0516fba01cf6c0c4dd113afeb56"
+    },
+    {
+      "byte_length": 18514,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/3d76ea4a92d93d247393deb09a02efe7fb3fdd04ae0ea870022ca0243a0587f0.jsonl",
+      "prefix": "hetznera-a",
+      "record_count": 8,
+      "sha256": "3d76ea4a92d93d247393deb09a02efe7fb3fdd04ae0ea870022ca0243a0587f0"
+    },
+    {
+      "byte_length": 9561,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/a7396b11b1671ffb0884f4bb21f979b24bf4c91fedfe865ec0f4c50175c1813b.jsonl",
+      "prefix": "hetznera-b",
+      "record_count": 5,
+      "sha256": "a7396b11b1671ffb0884f4bb21f979b24bf4c91fedfe865ec0f4c50175c1813b"
+    },
+    {
+      "byte_length": 4204,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/ec843c0caa2db26d0dc0128711be2108f7874d846306ae29fd98d33fb9da325a.jsonl",
+      "prefix": "hetznera-c",
+      "record_count": 4,
+      "sha256": "ec843c0caa2db26d0dc0128711be2108f7874d846306ae29fd98d33fb9da325a"
+    },
+    {
+      "byte_length": 16390,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/c6b543970346bd9a8ff972ece6b6864ab2a9ec69e2e67f28fdce52feb06ff70a.jsonl",
+      "prefix": "hetznera-d",
+      "record_count": 6,
+      "sha256": "c6b543970346bd9a8ff972ece6b6864ab2a9ec69e2e67f28fdce52feb06ff70a"
+    },
+    {
+      "byte_length": 7136,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/9586d8314da0977ddfe35312edd398df0b0b0f5a9908a58ddaeccf922b7bf2eb.jsonl",
+      "prefix": "hetznera-e",
+      "record_count": 3,
+      "sha256": "9586d8314da0977ddfe35312edd398df0b0b0f5a9908a58ddaeccf922b7bf2eb"
+    },
+    {
+      "byte_length": 9823,
+      "class": "issue",
+      "has_oversize_records": false,
+      "path": "set/shard/e31998bef7f817e0bf922fd60c9e8d2c5e22c5c2fd56d83923d1df04a0c1a7dc.jsonl",
+      "prefix": "hetznera-f",
+      "record_count": 6,
+      "sha256": "e31998bef7f817e0bf922fd60c9e8d2c5e22c5c2fd56d83923d1df04a0c1a7dc"
+    },
+    {
+      "byte_length": 4420,
+      "class": "attempt_outcome",
+      "has_oversize_records": false,
+      "path": "set/shard/8c7450f988e7c0bcaf4463cc4084f210dfce3224591700094ed65660cae31b8e.jsonl",
+      "prefix": "",
+      "record_count": 6,
+      "sha256": "8c7450f988e7c0bcaf4463cc4084f210dfce3224591700094ed65660cae31b8e"
+    }
+  ],
+  "snapshot_sequence": 248,
+  "store_uuid": "43f3f76f-2ce3-d613-9e25-d73a9451c143",
+  "tail": {
+    "byte_length": 27338,
+    "event_count": 67,
+    "has_oversize_records": false,
+    "origin_range": {
+      "first": [
+        "43f3f76f-2ce3-d613-9e25-d73a9451c143",
+        182
+      ],
+      "last": [
+        "43f3f76f-2ce3-d613-9e25-d73a9451c143",
+        248
+      ]
+    },
+    "path": "set/seg/8d28a5490624c8a5c334d5caae6ab3652a27555f5004aa433478daf8cf69a4c5.jsonl",
+    "sequence_range": [
+      182,
+      248
+    ],
+    "sha256": "8d28a5490624c8a5c334d5caae6ab3652a27555f5004aa433478daf8cf69a4c5"
+  },
+  "total_record_count": 344
+}
